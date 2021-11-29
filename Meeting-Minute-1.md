@@ -1,1 +1,7 @@
-# Hi
+** Date/Location: 
+## Attendees:
+## Start Time:
+## End Time:
+
+## Decisions:
+
