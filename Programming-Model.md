@@ -1,0 +1,1 @@
+We followed NBD model for our project
