@@ -134,6 +134,83 @@ Unsuccessful: Internet connection error.
 Exception: Stay on the same page.
 
 
+## Title:Create Lesson
+## Actor: Admin.
+## Scenario:
+* Admin can add a lesson.
+## Exception:
+* Lesson was previously created.
+## Precondition:
+* Must be admin.
+## Post-condition:
+Successful: lesson created.
+
+Unsuccessful: Unable to create lesson.
+
+Exception: Stay on the same page.
+
+
+## Title: Lesson List view.
+## Actor: Admin, User.
+## Scenario:
+* Admin can view list.
+* User can view list.
+
+## Exception:
+* Internet error.
+## Precondition:
+* Must be admin.
+* Must be registered user.
+
+## Post-condition:
+Successful: Able to see lesson list.
+
+Unsuccessful: Unable to find the lesson list.
+
+Exception: Stay on the same page.
+
+
+
+## Title: Delete lesson.
+## Actor: Admin.
+## Scenario:
+* Admin can delete lesson.
+
+## Exception:
+* Internet error.
+* lesson was not found or deleted or not created.
+## Precondition:
+* Must be admin.
+
+## Post-condition:
+Successful: lesson was successfully deleted.
+
+Unsuccessful: Unable to find the lesson.
+
+Exception: Stay on the same page.
+
+
+
+
+## Title: Update lesson.
+## Actor: Admin.
+## Scenario:
+* Admin can update lesson.
+* Admin can add additional lesson file.
+
+## Exception:
+* Internet error.
+* lesson was not found or deleted or not created.
+## Precondition:
+* Must be admin.
+
+## Post-condition:
+Successful: lesson was successfully updated.
+
+Unsuccessful: Unable to find the lesson.
+
+Exception: Stay on the same page.
+
 
 
 
