@@ -14,7 +14,7 @@
 
 
 ## Post-condition:
-Successful: Users login to the web app.
+Successful: Users log in to the web app.
 
 Unsuccessful: Due to network error or internet connectivity, users are unable to log in.
 
@@ -45,6 +45,7 @@ Due to network error or internet connectivity,  unable to register.
 
 Exception: 
 Stay on the same page if possible.
+
 ## Title:Select class
 ## Actor:User
 ## Scenario:
@@ -59,7 +60,7 @@ Stay on the same page if possible.
 ## Post-condition:
 Successful: user select desired class.
 
-Unsuccessful: User can’t find desired class. 
+Unsuccessful: The user can’t find the desired class. 
 
 Exception: Stay on the same page if possible.
 ## Title:Select subject
@@ -73,7 +74,7 @@ Exception: Stay on the same page if possible.
 ## Post-condition:
 Successful: user select desired subject.
 
-Unsuccessful: User can’t find desired subject. 
+Unsuccessful: The user can’t find the desired subject. 
 
 Exception: Stay on the same page if possible.
 ## Title:Comment
@@ -86,34 +87,35 @@ Exception: Stay on the same page if possible.
 ## Exception:
 * User input error.
 ## Precondition:
-* Have to be a register user or admin.
+* Have to be a registered user or admin.
 * Must have to study the content.
 
 
 ## Post-condition:
-Successful:Post a comment.
+Successful: Post a comment.
 
-Unsuccessful:Unsuccessful due some error.
+Unsuccessful: Unsuccessful due to some error.
 
-Exception:Stay on the same page if possible.
+Exception: Stay on the same page if possible.
 ## Title: Reply
 ## Actor: User,Admin.
 ## Scenario:
-* User can reply of a comment.
-* Admin can reply of a comment.
+* User can reply to a comment.
+* Admin can reply to a comment.
 
 ## Exception: 
 * User input error.
 
 ## Precondition:
-* Have to be a register user or admin.
+* Have to be a registered user or admin.
 ## Post-Condition
 
-Successful:Successfully reply of a comment.
+Successful: Successfully reply to a comment.
 
-Unsuccessful:Unsuccessful due to some error.
+Unsuccessful: Unsuccessful due to some error.
 
-Exception:Stay on the same page if possible.
+Exception: Stay on the same page if possible.
+
 ## Title:Download.
 ## Actor: user.
 ## Scenario:
@@ -125,11 +127,11 @@ Exception:Stay on the same page if possible.
 ## Precondition:
 * Must be a registered user.
 ## Post-condition:
-Successful:Starts download.
+Successful: Starts download.
 
-Unsuccessful:Internet connection error.
+Unsuccessful: Internet connection error.
 
-Exception:Stay in the same page.
+Exception: Stay on the same page.
 
 
 
